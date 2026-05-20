@@ -1,0 +1,21 @@
+.players-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+  padding: 16px;
+}
+.buttons-container {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin: 16px;
+}
+
+.spinner-container {
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  height: 100vh;
+}

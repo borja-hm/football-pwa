@@ -1,0 +1,31 @@
+<mat-card
+  class="player-card"
+  [routerLink]="['/player', player.idPlayer]">
+
+  <img
+    mat-card-image
+    [src]="player.strThumb"
+    [alt]="player.strPlayer">
+
+  <mat-card-content>
+
+    <h2>{{ player.strPlayer }}</h2>
+
+    <p>
+      <strong>Team:</strong>
+      {{ player.strTeam }}
+    </p>
+
+    <p>
+      <strong>Position:</strong>
+      {{ player.strPosition }}
+    </p>
+
+    <p>
+      <strong>Nationality:</strong>
+      {{ player.strNationality }}
+    </p>
+
+  </mat-card-content>
+
+</mat-card>

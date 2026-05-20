@@ -1,0 +1,98 @@
+@if (loading) {
+
+  <div class="spinner-container">
+    <mat-spinner />
+  </div>
+
+} @else if (player) {
+
+  <div class="detail-container">
+
+    <div class="header">
+
+      <h1>{{ player.strPlayer }}</h1>
+
+      <button
+        mat-raised-button
+        color="primary"
+        routerLink="/">
+
+        Back
+
+      </button>
+
+    </div>
+
+    <mat-card>
+
+      <img
+        mat-card-image
+        [src]="player.strThumb"
+        [alt]="player.strPlayer">
+
+      <mat-card-content>
+
+        <button
+          mat-raised-button
+          color="accent"
+          (click)="toggleDetails()">
+
+          Show all details
+
+        </button>
+
+        @if (showDetails) {
+
+          <mat-tab-group>
+
+            <mat-tab label="General">
+
+              <div class="tab-content">
+
+                <p>
+                  <strong>Team:</strong>
+                  {{ player.strTeam }}
+                </p>
+
+                <p>
+                  <strong>Position:</strong>
+                  {{ player.strPosition }}
+                </p>
+
+                <p>
+                  <strong>Nationality:</strong>
+                  {{ player.strNationality }}
+                </p>
+
+                <p>
+                  <strong>Born:</strong>
+                  {{ player.dateBorn }}
+                </p>
+
+              </div>
+
+            </mat-tab>
+
+            <mat-tab label="Biography">
+
+              <div class="tab-content">
+
+                <p>
+                  {{ player.strDescriptionEN }}
+                </p>
+
+              </div>
+
+            </mat-tab>
+
+          </mat-tab-group>
+
+        }
+
+      </mat-card-content>
+
+    </mat-card>
+
+  </div>
+
+}

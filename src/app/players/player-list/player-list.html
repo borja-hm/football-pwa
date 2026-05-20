@@ -1,0 +1,51 @@
+@if (loading) {
+
+  <div class="spinner-container">
+  <mat-spinner />
+  </div>
+
+} @else {
+
+  <div class="buttons-container">
+
+    <button
+      mat-raised-button
+      (click)="viewMode = 'cards'">
+
+      Cards
+
+    </button>
+
+    <button
+      mat-raised-button
+      (click)="viewMode = 'table'">
+
+      Table
+
+    </button>
+
+  </div>
+
+  @if (viewMode === 'cards') {
+
+    <div class="players-grid" @fadeIn>
+
+      @for (player of players; track player.idPlayer) {
+
+        <app-player-card
+          [player]="player" @fadeIn>
+        </app-player-card>
+
+      }
+
+    </div>
+
+  } @else {
+
+    <app-player-grid
+      [players]="players">
+    </app-player-grid>
+
+  }
+
+}
