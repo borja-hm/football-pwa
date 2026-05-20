@@ -1,0 +1,94 @@
+{
+  "configVersion": 1,
+  "timestamp": 1779293852330,
+  "index": "/football-pwa/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/football-pwa/favicon.ico",
+        "/football-pwa/index.html",
+        "/football-pwa/main-HFWFPNEB.js",
+        "/football-pwa/manifest.webmanifest",
+        "/football-pwa/polyfills-5CFQRCPP.js",
+        "/football-pwa/styles-DTTV3AOM.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/football-pwa/icons/icon-128x128.png",
+        "/football-pwa/icons/icon-144x144.png",
+        "/football-pwa/icons/icon-152x152.png",
+        "/football-pwa/icons/icon-192x192.png",
+        "/football-pwa/icons/icon-384x384.png",
+        "/football-pwa/icons/icon-512x512.png",
+        "/football-pwa/icons/icon-72x72.png",
+        "/football-pwa/icons/icon-96x96.png"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "api-football",
+      "patterns": [
+        "https:\\/\\/www\\.thesportsdb\\.com\\/.*"
+      ],
+      "strategy": "performance",
+      "maxSize": 50,
+      "maxAge": 86400000,
+      "timeoutMs": 10000,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    }
+  ],
+  "hashTable": {
+    "/football-pwa/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
+    "/football-pwa/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
+    "/football-pwa/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
+    "/football-pwa/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
+    "/football-pwa/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
+    "/football-pwa/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
+    "/football-pwa/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
+    "/football-pwa/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
+    "/football-pwa/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
+    "/football-pwa/index.html": "c908756969c001fbe52e7416359adbd7053cc402",
+    "/football-pwa/main-HFWFPNEB.js": "969e6ffa3e913202de7a8906ff128df48b7646f1",
+    "/football-pwa/manifest.webmanifest": "e8365e85fb4fd885e491fd31e0f78a853f5aab92",
+    "/football-pwa/polyfills-5CFQRCPP.js": "f2241e9a25858f895ce299d15f6f22e849e2fd72",
+    "/football-pwa/styles-DTTV3AOM.css": "0e0cee5c9384d34a51ec05b04c06a13450465590"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
